@@ -1,0 +1,119 @@
+export default function GamingDiscordHub() {
+  const servers = [
+    {
+      name: "Main Gaming Server",
+      description: "Chill gaming community with events and voice chats.",
+      link: "https://discord.gg/yourinvite",
+    },
+    {
+      name: "Competitive Squad",
+      description: "Find teammates and compete in tournaments.",
+      link: "https://discord.gg/yourinvite",
+    },
+    {
+      name: "Content Creator Hub",
+      description: "Share videos, streams, and gaming clips.",
+      link: "https://discord.gg/yourinvite",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-[#0b1020] via-[#111827] to-black text-white font-sans overflow-hidden">
+      <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top,rgba(168,85,247,0.4),transparent_40%)]" />
+
+      <header className="relative z-10 px-6 py-8 flex items-center justify-between border-b border-white/10 backdrop-blur-sm">
+        <h1 className="text-3xl md:text-4xl font-extrabold tracking-wide">
+          🎮 Kory's Gaming Hub
+        </h1>
+
+        <a
+          href="#servers"
+          className="bg-purple-600 hover:bg-purple-500 transition px-5 py-2 rounded-2xl shadow-lg"
+        >
+          Join Servers
+        </a>
+      </header>
+
+      <main className="relative z-10 px-6 py-16 max-w-6xl mx-auto">
+        <section className="text-center mb-20">
+          <h2 className="text-5xl md:text-7xl font-black leading-tight mb-6 bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 text-transparent bg-clip-text">
+            LEVEL UP YOUR COMMUNITY
+          </h2>
+
+          <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto">
+            Share your Discord servers, connect with gamers, host events,
+            and build an awesome online gaming community.
+          </p>
+
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <a
+              href="#servers"
+              className="bg-purple-600 hover:bg-purple-500 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-2xl"
+            >
+              Explore Servers
+            </a>
+
+            <a
+              href="https://discord.com"
+              target="_blank"
+              className="border border-white/20 hover:border-purple-400 hover:bg-white/5 transition px-8 py-4 rounded-2xl text-lg font-semibold"
+            >
+              Open Discord
+            </a>
+          </div>
+        </section>
+
+        <section
+          id="servers"
+          className="grid md:grid-cols-3 gap-8"
+        >
+          {servers.map((server, index) => (
+            <div
+              key={index}
+              className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-3xl p-6 hover:scale-105 transition duration-300 shadow-2xl"
+            >
+              <div className="text-5xl mb-4">🕹️</div>
+
+              <h3 className="text-2xl font-bold mb-3">
+                {server.name}
+              </h3>
+
+              <p className="text-gray-300 mb-6">
+                {server.description}
+              </p>
+
+              <a
+                href={server.link}
+                target="_blank"
+                className="inline-block bg-gradient-to-r from-purple-500 to-pink-500 hover:opacity-90 transition px-5 py-3 rounded-2xl font-semibold shadow-lg"
+              >
+                Join Discord
+              </a>
+            </div>
+          ))}
+        </section>
+
+        <section className="mt-24 text-center">
+          <div className="bg-white/5 border border-white/10 rounded-3xl p-10 backdrop-blur-xl shadow-2xl">
+            <h2 className="text-4xl font-black mb-4">
+              🚀 Ready to Grow Your Community?
+            </h2>
+
+            <p className="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">
+              Replace the Discord invite links with your own and start sharing
+              your gaming servers with friends and followers.
+            </p>
+
+            <button className="bg-cyan-500 hover:bg-cyan-400 transition px-8 py-4 rounded-2xl text-black text-lg font-bold shadow-lg">
+              Start Gaming
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <footer className="relative z-10 border-t border-white/10 mt-20 py-6 text-center text-gray-400">
+        Built for gamers • Powered by Discord communities 🎧
+      </footer>
+    </div>
+  );
+}
